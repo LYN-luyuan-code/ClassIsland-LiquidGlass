@@ -1,0 +1,7 @@
+id: luyuan.liquidglass.settings
+name: Liquid Glass 设置
+description: 保留远程可见的玻璃材质；固定预览、精简设置。适配 ClassIsland 2.1.0.1。
+entranceAssembly: LiquidGlass.Plugin.dll
+apiVersion: 2.1.0.1
+version: 1.5.4.0
+author: luyuan

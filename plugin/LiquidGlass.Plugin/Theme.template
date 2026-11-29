@@ -1,0 +1,29 @@
+<Styles xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:system="clr-namespace:System;assembly=System.Runtime" xmlns:controls="clr-namespace:ClassIsland.Controls;assembly=ClassIsland" xmlns:ci="http://classisland.tech/schemas/xaml/core">
+ <Styles.Resources>
+  <SolidColorBrush x:Key="LG.Foreground" Color="{{foreground}}"/>
+  <SolidColorBrush x:Key="LG.Secondary" Color="{{secondary}}"/>
+  <LinearGradientBrush x:Key="LG.Background" StartPoint="0%,0%" EndPoint="100%,100%"><GradientStop Offset="0" Color="{{bright}}"/><GradientStop Offset="0.48" Color="{{base}}"/><GradientStop Offset="1" Color="{{bottom}}"/></LinearGradientBrush>
+  <LinearGradientBrush x:Key="LG.Edge" StartPoint="0%,0%" EndPoint="100%,100%"><GradientStop Offset="0" Color="{{edge1}}"/><GradientStop Offset="0.24" Color="{{edge1}}"/><GradientStop Offset="0.52" Color="{{edge2}}"/><GradientStop Offset="0.82" Color="{{edge3}}"/><GradientStop Offset="1" Color="{{edge3}}"/></LinearGradientBrush>
+  <CornerRadius x:Key="LG.CornerRadius">{{radius}}</CornerRadius>
+  <system:Double x:Key="LG.Radius">{{radius}}</system:Double>
+  <Thickness x:Key="LG.Border">{{border}}</Thickness>
+  <BoxShadows x:Key="LG.Shadow">{{shadow}}</BoxShadows>
+ </Styles.Resources>
+ <StyleInclude Source="avares://ClassIsland/XamlThemes/FluentTheme/Styles.axaml"/>
+ <Style Selector="controls|MainWindowLine">
+  <Setter Property="Foreground" Value="{DynamicResource LG.Foreground}"/>
+  <Setter Property="(ci:MainWindowStylesAssist.CornerRadius)" Value="{DynamicResource LG.Radius}"/>
+ </Style>
+ <Style Selector="Border.line-background, Border.line-background-frame">
+  <Setter Property="Opacity" Value="1"/><Setter Property="IsHitTestVisible" Value="False"/>
+  <Setter Property="CornerRadius" Value="{DynamicResource LG.CornerRadius}"/>
+  <Setter Property="Background" Value="{DynamicResource LG.Background}"/>
+  <Setter Property="BorderThickness" Value="{DynamicResource LG.Border}"/>
+  <Setter Property="BorderBrush" Value="{DynamicResource LG.Edge}"/>
+  <Setter Property="BoxShadow" Value="{DynamicResource LG.Shadow}"/>
+ </Style>
+ <Style Selector="controls|MainWindowLine Border[(ci|MainWindowStylesAssist.IsCustomBackgroundColorEnabled)=True].line-background">
+  <Setter Property="Background" Value="{DynamicResource LG.Background}"/>
+ </Style>
+ <Style Selector="controls|MainWindowLine :is(Control).l-secondary"><Setter Property="TextElement.Foreground" Value="{DynamicResource LG.Secondary}"/></Style>
+</Styles>

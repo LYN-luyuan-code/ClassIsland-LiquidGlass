@@ -1,0 +1,14 @@
+.debug/
+.DS_Store
+node_modules/
+**/bin/
+**/obj/
+**/.avalonia-build-tasks/
+.handoff-import/
+.impeccable/
+GIT_STATUS_导出时.txt
+__pycache__/
+
+# Keep technical handoffs; conversation exports and local records stay local.
+handoff/*
+!handoff/1.*.md
