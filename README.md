@@ -4,7 +4,9 @@ ClassIsland 2.x 的玻璃外观主题与设置插件，保留官方 Fluent 模�
 
 ## 当前版本与安装
 
-下载 [1.5.4 材质预览版安装包](dist/LiquidGlass-Windows-材质预览版-1.5.4.cipx)，在 ClassIsland 插件页选择「从本地安装」。保存工作后自行完整退出并重新打开 ClassIsland，再进入「应用设置 → 扩展 → Liquid Glass」。已有参数会保留。
+[**下载插件安装包（.cipx）**](https://github.com/LYN-luyuan-code/ClassIsland-LiquidGlass/releases/download/v1.5.4/LiquidGlass-Windows-1.5.4.cipx) · [**下载 ZIP 安装包**](https://github.com/LYN-luyuan-code/ClassIsland-LiquidGlass/releases/download/v1.5.4/LiquidGlass-Windows-1.5.4.zip) · [Releases 页面](https://github.com/LYN-luyuan-code/ClassIsland-LiquidGlass/releases/latest)
+
+ZIP 解压后得到 `.cipx` 和安装说明。在 ClassIsland 插件页选择「从本地安装」，选择 cipx。保存工作后自行完整退出并重新打开 ClassIsland，再进入「应用设置 → 扩展 → Liquid Glass」。已有参数会保留。
 
 当前支持固定顶部预览、独立窗口置顶、实时参数调节、JSON 预设导入导出，以及 WGC 后方窗口取图、兼容取图和可选本机截图模式。**本机截图模式的「排除 CI 自身」可能导致远程桌面、录屏或共享中看不到课表**；需要远程可见时请选择合适的取图方式并实测。WGC 可能显示系统捕获黄框。
 
